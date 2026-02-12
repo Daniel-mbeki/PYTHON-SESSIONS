@@ -1,0 +1,4 @@
+Hello world, this is awesome!!
+File Handling and Exception Handling
+File Handling - ability to perform verious operations on file
+Open() function is necessary / syntax open(filename, "mode")
